@@ -4,6 +4,11 @@
 
 All readings are available on the course portal or in the `readings` folder of this repo.
 
+## Lecture 7 (3.12.2026) - Consultations and brainstorming
+
+- The consultation is gonna be held in person by Kamil
+- See the corresponding and sign up for a time slot
+
 ## Lecture 6 (26.11.2026) - Opertionalization and experimental design put together
 
 - This lecture will be held **in person** by Kamil
