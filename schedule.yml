@@ -26,6 +26,7 @@ rows:
     lecture: 1
     lead: Bao
     location: zoom
+
   - date: 2026-10-29
     type: lecture
     lecture: 2
@@ -40,20 +41,17 @@ rows:
     type: lecture
     lecture: 4
     lead: Kamil
-    title: Experiments & operationalization
-    desc: Specific topic to be announced.
+
+
   - date: 2026-11-19
     type: lecture
     lecture: 5
     lead: Kamil
-    title: Experiments & operationalization
-    desc: Specific topic to be announced.
+
   - date: 2026-11-26
     type: lecture
     lecture: 6
     lead: Kamil
-    title: Experiments & operationalization
-    desc: Specific topic to be announced.
 
   - date: 2026-12-03
     type: mentoring
